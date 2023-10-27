@@ -1,12 +1,19 @@
-# 1. Group 
-> Directory (ies): Test
+# Sample - Follow the template (copy and then complete)
 
-> Purpose:Test
+> Directory (ies): List here the main directories 
 
-> Dependencies with other Groups: G2
+> Purpose:Describe here what the source code assigned to your group does, 
+
+> Dependencies with other Groups: G2, etc...
 
 
-# 2. Group
-> Test
+# 1. Group
+> Directory (ies): List here the main directories 
 
+> Purpose:Describe here what the source code assigned to your group does, 
+
+> Dependencies with other Groups: G2, etc...
+
+
+#2. Group ....
 
