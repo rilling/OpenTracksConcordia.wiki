@@ -17,3 +17,10 @@
 
 #2. Group ....
 
+# 4. Group
+> Directories: src/main/java/de/dennisguse/opentracks/chart
+
+> Purpose: The source code assigned to the group is used to display statistics that are frequently updated.
+(to be enhanced)
+
+> Dependencies:
