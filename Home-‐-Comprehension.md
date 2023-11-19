@@ -24,3 +24,10 @@
 (to be enhanced)
 
 > Dependencies:
+
+# 10. Group
+> Directories: src/main/java/de/dennisguse/opentracks/viewmodels
+
+> Purpose: TODO
+
+> Dependencies:
