@@ -28,7 +28,7 @@
 # 6. Group
 > Directories: src/main/java/de/dennisguse/opentracks/
 
-> Purpose: Add different states of START,STOP, RESUME to tracking feature along with additional visual enhancements.
+> Purpose: Add different states of START,STOP, RESUME to the tracking feature along with additional visual enhancements.
 
 > Dependencies: 
 
