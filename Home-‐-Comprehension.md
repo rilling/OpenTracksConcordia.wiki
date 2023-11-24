@@ -68,6 +68,16 @@ Issue was to give user option to select one of the 3 feature (show speed, distan
 # 10. Group
 > Directories: src/main/java/de/dennisguse/opentracks/viewmodels
 
-> Purpose: TODO
+> Purpose: The code within the `viewmodels` directory is dedicated to presenting the user's movement statistics and related details, such as time, distance, and speed. The classes contained in this directory include:
+
+   -  `ClockViewHolder.java`- This class functions as a view holder specifically tailored for displaying a clock, showcasing the current date and time.
+
+   - `GenericStatisticsViewHolder.java`- Designed for view holders used in presenting statistics related to recorded tracks in the app, this class encompasses details such as the current date and time, user's covered distance, moving time, total time, and speed metrics (max speed, moving speed, and average speed) throughout the entire movement. The class hierarchy offers a modular and extensible framework for displaying statistics.
+
+   - `Mapping.java`- A utility class providing a method for establishing a mapping between string keys and callable objects responsible for instantiating specific instances of `StatisticViewHolder.java`. This mapping dynamically creates instances of view holders for various statistics based on string keys. The purpose is to centralize and offer a convenient way to create instances of different `StatisticViewHolder.java` subclasses using string identifiers. This proves useful in scenarios where the displayed statistics are configurable or dynamic, functioning as a factory for creating appropriate view holders.
+
+   - `SensorStatisticsViewHolder.java`- This abstract base class for view holders handles the presentation of sensor-related and location-based statistics, including time, date, distance, and speed within an overall movement captured in a single stats record.
+
+   - `StatisticViewHolder.java`- Serving as a generic base, this class facilitates the creation of view holders capable of displaying diverse types of statistics in the app. The integration of data binding and the abstraction provided by this class presents a flexible and extensible approach for managing various statistics in a modular manner.
 
 > Dependencies:
