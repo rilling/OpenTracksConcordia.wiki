@@ -70,7 +70,7 @@ Issue was to give user option to select one of the 3 feature (show speed, distan
    
    - `SpeedFormatter.java`: `SpeedFormatter` is responsible for formatting speed values based on the specified unit system and whether the result should be in speed or pace. It follows the builder pattern for customization and provides methods for formatting speeds.
 
-> Purpose2: The source code assigned to the group is used to announce the user's statistics (speech output).
+> Purpose2: The source code assigned to the group is used to announce the user's statistics and needs to be edited to include motivational quotes also (speech output).
 - Issue [#185](https://github.com/rilling/OpenTracksConcordia/issues/185)
 Issue was to give user option to select one of the 3 feature (show speed, distance or heart rate) that user needs and show that data in the notification. The feature uses multiple files. The files that were used for resolving this files are (not all files have code changes but were dependent for execution)
 
