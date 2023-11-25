@@ -15,7 +15,7 @@
 > Dependencies with other Groups: G2, etc...
 
 
-#2. Group 
+# 2. Group 
 > Directory (ies):
 - src/main/res/xml/settings_announcements.xml
 - src/main/res/values/strings.xml
