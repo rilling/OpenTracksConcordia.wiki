@@ -73,10 +73,49 @@ Issue was to give user option to select one of the 3 feature (show speed, distan
    -  `ClockViewHolder.java`- This class functions as a view holder specifically tailored for displaying a clock, showcasing the current date and time.
 
    - `GenericStatisticsViewHolder.java`- Designed for view holders used in presenting statistics related to recorded tracks in the app, this class encompasses details such as the current date and time, user's covered distance, moving time, total time, and speed metrics (max speed, moving speed, and average speed) throughout the entire movement. The class hierarchy offers a modular and extensible framework for displaying statistics.
+      
+   - Subclasses of `GenericStatisticsViewHolder.java`- 
+      - `Distance` - Represents distance-related statistics.
+
+      - `TotalTime` - Represents total time-related statistics.
+
+      - `MovingTime` - Represents moving time-related statistics.
+
+      - `SpeedOrPace` (Abstract Class) - Represents either speed or pace statistics.
+
+      - `PaceVH` - Represents pace statistics.
+
+      - `AverageMovingSpeed` - Represents average moving speed-related statistics.
+
+      - `AverageSpeed` - Represents average speed-related statistics.
+
+      - `MaxSpeed` - Represents maximum speed-related statistics.
+
+      - `AverageMovingPace` - Represents average moving pace-related statistics.
+
+      - `AveragePace` - Represents average pace-related statistics.
+
+      - `FastestPace` - Represents fastest pace-related statistics.
+
+      - `Altitude` - Represents altitude-related statistics.
+
+      - `Gain` - Represents altitude gain-related statistics.
+
+      - `Loss` - Represents altitude loss-related statistics.
+
+      - `Coordinates` - Represents location coordinates-related statistics.
 
    - `Mapping.java`- A utility class providing a method for establishing a mapping between string keys and callable objects responsible for instantiating specific instances of `StatisticViewHolder.java`. This mapping dynamically creates instances of view holders for various statistics based on string keys. The purpose is to centralize and offer a convenient way to create instances of different `StatisticViewHolder.java` subclasses using string identifiers. This proves useful in scenarios where the displayed statistics are configurable or dynamic, functioning as a factory for creating appropriate view holders.
 
    - `SensorStatisticsViewHolder.java`- This abstract base class for view holders handles the presentation of sensor-related and location-based statistics, including time, date, distance, and speed within an overall movement captured in a single stats record.
+
+   - Subclasses of `SensorStatisticsViewHolder.java`- 
+
+      - `SensorHeartRate` - Represents heart rate sensor-related statistics.
+
+      - `SensorCadence` - Represents cadence sensor-related statistics.
+
+      - `SensorPower` - Represents power sensor-related statistics.
 
    - `StatisticViewHolder.java`- Serving as a generic base, this class facilitates the creation of view holders capable of displaying diverse types of statistics in the app. The integration of data binding and the abstraction provided by this class presents a flexible and extensible approach for managing various statistics in a modular manner.
 
