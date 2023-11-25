@@ -74,11 +74,13 @@ Issue was to give user option to select one of the 3 feature (show speed, distan
 - Issue [#185](https://github.com/rilling/OpenTracksConcordia/issues/185)
 Issue was to give user option to select one of the 3 feature (show speed, distance or heart rate) that user needs and show that data in the notification. The feature uses multiple files. The files that were used for resolving this files are (not all files have code changes but were dependent for execution)
 
-   - `VoiceAnnouncementManager.java`: The `VoiceAnnouncementManager` class serves as the voice announcement handler. Meaning it handles when (at a time or sitance schedule) and which announcement (stats or quotes) should be spoken.
+   - `VoiceAnnouncementManager.java`: The `VoiceAnnouncementManager` class serves as the voice announcement handler. Meaning it handles when (at a time or distance schedule) and which announcement (stats or quotes) should be spoken.
 
-   - `VoiceAnnouncement.java`: The `VoiceAnnouncement` class 
+   - `VoiceAnnouncement.java`: The `VoiceAnnouncement` class serves to announce the statistics or message by calling the text to speech functionality
 
-   - `VoiceAnnouncementUtils.java`: The `VoiceAnnouncementUtils` class serves as a sort of middleware between the voice announcements and the sentences to be spoken.
+   - `VoiceAnnouncementUtils.java`: The `VoiceAnnouncementUtils` class serves as a sort of middleware between the voice announcements and the sentences to be spoken. It appends multiple statistics together like time and distance and when it comes to motivational message announcements, it randomizes between them for a variety of encouragement quotes.
+ 
+   - `MotivationalAnnouncements.java`: The `MotivationalAnnouncements` class is to show modularity and it contains a set of predefined messages set by the developer that serves as the string to be passed to the function that would be called in a class to convert the text to speech.
 
 
 
