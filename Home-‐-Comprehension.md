@@ -34,12 +34,14 @@ Speech Output:
 
 # 4. Group
 > Directories: 
+- src/main/java/de/dennisguse/opentracks
 - src/main/java/de/dennisguse/opentracks/chart
 - src/main/java/de/dennisguse/opentracks/data/models (used in resolving [#177](https://github.com/rilling/OpenTracksConcordia/issues/177))
 - src/main/java/de/dennisguse/opentracks/services (used in resolving [#177](https://github.com/rilling/OpenTracksConcordia/issues/177))
-- src/main/java/de/dennisguse/opentracks (used in resolving [#177](https://github.com/rilling/OpenTracksConcordia/issues/177))
+- src/main/java/de/dennisguse/opentracks/services/announcement (used in resolving [#185](https://github.com/rilling/OpenTracksConcordia/issues/185))
+- src/main/java/de/dennisguse/opentracks/util (used in resolving [#185](https://github.com/rilling/OpenTracksConcordia/issues/185))
 
-> Purpose: The source code assigned to the group is used to display statistics that are frequently updated.
+> Purpose1: The source code assigned to the group is used to display statistics that are frequently updated.
 (to be enhanced)
 - Issue [#177](https://github.com/rilling/OpenTracksConcordia/issues/177)
 Issue was to give user option to select one of the 3 feature (show speed, distance or heart rate) that user needs and show that data in the notification. The feature uses multiple files. The files that were used for resolving this files are (not all files have code changes but were dependent for execution)
@@ -67,6 +69,18 @@ Issue was to give user option to select one of the 3 feature (show speed, distan
    - `Speed.java`: The `Speed` class represents a speed value and provides utility methods for handling speed conversions. It supports various constructors for creating instances based on different parameters, static methods for mathematical operations, and instance methods for conversions between different unit systems.
    
    - `SpeedFormatter.java`: `SpeedFormatter` is responsible for formatting speed values based on the specified unit system and whether the result should be in speed or pace. It follows the builder pattern for customization and provides methods for formatting speeds.
+
+> Purpose2: The source code assigned to the group is used to announce the user's statistics (speech output).
+- Issue [#185](https://github.com/rilling/OpenTracksConcordia/issues/185)
+Issue was to give user option to select one of the 3 feature (show speed, distance or heart rate) that user needs and show that data in the notification. The feature uses multiple files. The files that were used for resolving this files are (not all files have code changes but were dependent for execution)
+
+   - `VoiceAnnouncementManager.java`: The `VoiceAnnouncementManager` class serves as the voice announcement handler. Meaning it handles when (at a time or sitance schedule) and which announcement (stats or quotes) should be spoken.
+
+   - `VoiceAnnouncement.java`: The `VoiceAnnouncement` class 
+
+   - `VoiceAnnouncementUtils.java`: The `VoiceAnnouncementUtils` class serves as a sort of middleware between the voice announcements and the sentences to be spoken.
+
+
 
 > Dependencies:
 
