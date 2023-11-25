@@ -15,7 +15,23 @@
 > Dependencies with other Groups: G2, etc...
 
 
-#2. Group ....
+#2. Group 
+> Directory (ies):
+- src/main/res/xml/settings_announcements.xml
+- src/main/res/values/strings.xml
+- src/main/res/values/settings.xml
+- src/main/java/de/dennisguse/opentracks/settings/PreferencesUtils.java
+- src/main/java/de/dennisguse/opentracks/services/announcement/VoiceAnnouncementUtils.java
+- src/main/java/de/dennisguse/opentracks/util/CTime.java
+
+> Purpose: 
+Have implemented the Time of day announcement feature on select intervals.
+For example:
+Speech Output:
+"Time: 14:45", "Total Route: 22KM". "Pace: 4:49", etc.
+
+> Dependencies with other Groups: G2
+
 
 # 4. Group
 > Directories: 
