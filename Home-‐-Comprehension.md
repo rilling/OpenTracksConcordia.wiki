@@ -24,8 +24,8 @@
 - src/main/java/de/dennisguse/opentracks/services/announcement/VoiceAnnouncementUtils.java
 - src/main/java/de/dennisguse/opentracks/util/CTime.java
 
-> Purpose:Implemented the Time of day announcement feature on select intervals.
-- For example:
+> Purpose: Implemented the Time of day announcement feature on select intervals.
+* For example: 
 Speech Output:
 "Time: 14:45", "Total Route: 22KM". "Pace: 4:49", etc.
 
