@@ -95,7 +95,8 @@ Issue was to give user option to select one of the 3 feature (show speed, distan
 # 9. Group
 > Directories : src/main/java/de/dennisguse/opentracks/publicapi/
 
-### Purpose : The Java classes are part of an Android application that involves tracking outdoor activities such as running, cycling, etc. The classes are designed to expose certain functionalities through a public API, allowing external components to interact with the application. The three classes—`AbstractAPIActivity`, `StartRecording`, and `StopRecording`—are essential in managing the lifecycle of tracking activities, starting and stopping recording sessions, and handling related tasks.
+### Purpose :
+The Java classes are part of an Android application that involves tracking outdoor activities such as running, cycling, etc. The classes are designed to expose certain functionalities through a public API, allowing external components to interact with the application. The three classes—`AbstractAPIActivity`, `StartRecording`, and `StopRecording`—are essential in managing the lifecycle of tracking activities, starting and stopping recording sessions, and handling related tasks.
 
 1. **AbstractAPIActivity.java:**
    - **Purpose:** This class serves as the base activity for API-related actions, providing a common structure for handling API requests. It extends the `AppCompatActivity` from Android, indicating that it is a user interface component.
