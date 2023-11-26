@@ -95,7 +95,7 @@ Issue was to give user option to select one of the 3 feature (show speed, distan
 # 9. Group
 > Directories : src/main/java/de/dennisguse/opentracks/publicapi/
 
-### Purpose :
+> Purpose :
 The Java classes are part of an Android application that involves tracking outdoor activities such as running, cycling, etc. The classes are designed to expose certain functionalities through a public API, allowing external components to interact with the application. The three classes—`AbstractAPIActivity`, `StartRecording`, and `StopRecording`—are essential in managing the lifecycle of tracking activities, starting and stopping recording sessions, and handling related tasks.
 
 1. **AbstractAPIActivity.java:**
@@ -122,7 +122,7 @@ The Java classes are part of an Android application that involves tracking outdo
       - **Foreground Service:** Inherits the configuration for running the service in the foreground.
       - **Post-Stop Service Control:** Specifies whether to stop the service after the recording is stopped.
 
-### Relation of Each Class:
+> Relation of Each Class:
 1. **AbstractAPIActivity -> StartRecording:**
    - `StartRecording` extends `AbstractAPIActivity`, inheriting its structure and functionality.
    - `StartRecording` provides the concrete implementation of the `execute` method required by `AbstractAPIActivity`.
@@ -138,7 +138,7 @@ The Java classes are part of an Android application that involves tracking outdo
    - They exhibit a similar structure and lifecycle management, ensuring a consistent approach to handling API-related actions.
    - While `StartRecording` focuses on initiating activity recording, `StopRecording` concentrates on concluding recording and exporting data.
 
-### Additional Files using classes:
+> Additional Classes used:
 
 1. **ContentProviderUtils.java**:
     - Handles interactions with the content provider, possibly for retrieving or modifying track-related information.
