@@ -97,7 +97,7 @@ Issue was to give user option to select one of the 3 feature (show speed, distan
 
 > Purpose : The Java classes are part of an Android application that involves tracking outdoor activities such as running, cycling, etc. The classes are designed to expose certain functionalities through a public API, allowing external components to interact with the application. The three classes—`AbstractAPIActivity`, `StartRecording`, and `StopRecording`—are essential in managing the lifecycle of tracking activities, starting and stopping recording sessions, and handling related tasks.
 
-1. **AbstractAPIActivity:**
+1. **AbstractAPIActivity.java:**
    - **Purpose:** This class serves as the base activity for API-related actions, providing a common structure for handling API requests. It extends the `AppCompatActivity` from Android, indicating that it is a user interface component.
    - **Key Features:**
       - **Service Connection:** Establishes a connection to the `TrackRecordingService`, a critical component responsible for managing the recording of activities.
@@ -105,7 +105,7 @@ Issue was to give user option to select one of the 3 feature (show speed, distan
       - **Lifecycle Management:** Initiates the necessary actions during the activity lifecycle, including creation and finishing based on API availability.
       - **Toast Notification:** Displays a notification if the public API is disabled.
 
-2. **StartRecording:**
+2. **StartRecording.java:**
    - **Purpose:** This class extends `AbstractAPIActivity` and focuses on initiating the recording of a new activity track.
    - **Key Features:**
       - **Starts New Track:** Utilizes the `TrackRecordingService` to commence a new activity track.
@@ -113,7 +113,7 @@ Issue was to give user option to select one of the 3 feature (show speed, distan
       - **Dashboard Integration:** Optionally starts a dashboard if the public API dashboard feature is enabled.
       - **Foreground Service:** Configures the service to run in the foreground.
 
-3. **StopRecording:**
+3. **StopRecording.java:**
    - **Purpose:** Also extending `AbstractAPIActivity`, this class handles the conclusion of an ongoing activity recording.
    - **Key Features:**
       - **Ends Current Track:** Utilizes the `TrackRecordingService` to end the current activity track.
@@ -122,7 +122,6 @@ Issue was to give user option to select one of the 3 feature (show speed, distan
       - **Post-Stop Service Control:** Specifies whether to stop the service after the recording is stopped.
 
 ### Relation of Each Class:
-
 1. **AbstractAPIActivity -> StartRecording:**
    - `StartRecording` extends `AbstractAPIActivity`, inheriting its structure and functionality.
    - `StartRecording` provides the concrete implementation of the `execute` method required by `AbstractAPIActivity`.
@@ -140,22 +139,19 @@ Issue was to give user option to select one of the 3 feature (show speed, distan
 
 ### Additional Files using classes:
 
-1. *ContentProviderUtils.java*:
+1. **ContentProviderUtils.java**:
     - Handles interactions with the content provider, possibly for retrieving or modifying track-related information.
 
-2. *RecordingData.java*:
+2. **RecordingData.java**:
     - Contains data related to the ongoing recording, likely providing access to the current track being recorded.
 
-3. *TrackRecordingService.java*:
+3. **TrackRecordingService.java**:
     - Manages the recording of tracks, exposing methods to start, stop, and retrieve information about ongoing recordings.
 
-4. *ExportUtils.java*:
+4. **ExportUtils.java**:
     - Contains utilities for exporting workout data, presumably related to tracks or recordings. 
 
 
-
-
-> Dependencies: 
 
 # 10. Group
 > Directories: src/main/java/de/dennisguse/opentracks/viewmodels
