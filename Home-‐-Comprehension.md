@@ -159,10 +159,61 @@ Issue was to give user option to select one of the 3 feature (show speed, distan
 ### Dependencies:
 
 # 6. Group
-> Directories: src/main/java/de/dennisguse/opentracks/
+## Directories
+- src/main/res/layout/track_stopped.xml
+- src/main/res/layout/track_recording.xml
+- src/main/res/layout/track_list.xml
+- src/main/java/de/dennisguse/opentracks/TrackListActivity.java
+- src/main/java/de/dennisguse/opentracks/TrackRecordingActivity.java
 
-> Purpose: Add different states of START,STOP, RESUME to the tracking feature along with additional visual enhancements.
+## Purpose
 
+### Start/Stop Button Modification:
+- Refined the Start/Stop button to be more descriptive and user-friendly. The updated design ensures clarity, making it intuitively understandable for users to initiate or halt processes.
+
+### Consistent UI Enhancement Across Views:
+- Implemented a cohesive design approach by updating all related buttons in various views that share the same purpose. This consistency not only improves the overall aesthetics but also streamlines user interaction.
+
+### Introduction of Pause and Resume Functionality:
+- Introduced additional states and buttons, such as the Pause and Resume buttons, to provide users with more control over ongoing processes. This enhancement allows users to temporarily halt and later resume tasks according to their preferences.
+
+### Extended Functionality Integration:
+- Implemented the necessary functionality to ensure that each button performs its intended action seamlessly. This includes backend enhancements to enable the buttons to execute tasks effectively, ensuring a smooth and responsive user experience.
+
+##Explanation
+
+1. Track Stopped Screen (src/main/res/layout/track_stopped.xml):
+This file governs the layout of the screen accessed when the user pauses tracking. Notably, adjustments have been made to the Resume and Finish buttons to address a specific issue. Styling elements have been incorporated in alignment with documented requirements.
+2. Track List Screen (src/main/res/layout/track_list.xml):
+Responsible for defining the layout structure of a screen displaying a list of tracks and associated UI elements. Modifications to this file primarily focus on introducing a styled "START WORKOUT" button, contributing to a more user-friendly interface.
+3. Track List Activity (src/main/java/de/dennisguse/opentracks/TrackListActivity.java):
+This Java file plays an important role in managing the Track List screen. Team members have worked on improving the intuitiveness of the "Start" button, making colour adjustments for visual appeal, and refining the functionality related to the "Stop/Resume" action.
+4. Track Recording Screen (src/main/res/layout/track_recording.xml):
+The UI of the hold-to-stop button has been enhanced for improved clarity and accessibility. The button, now labelled "HOLD TO STOP," ensures a more intuitive understanding of its functionality during ongoing processes.
+5. Track Recording Activity (src/main/java/de/dennisguse/opentracks/TrackRecordingActivity.java):
+This Java file governs the functionality of the "stop" button, which has been transformed into a "pause" function within the "holdToStopButton." Users can now temporarily halt ongoing activities and resume them seamlessly. Additionally, colour and layout modifications have been applied to align with specified design requirements.
+
+## Enhancement request:
+
+### Issue #192: Change START button
+
+**Problem: ** Currently the start button is not clearly labeled.
+**Solution: ** The button buttons were modified so that they have different states: START,STOP, RESUME. and be even label that way + different colour which enhances the overall UI experience. Buttons were also changed so that they were more intuitive and user friendly.
+
+**Subtask 1:** Update the Resume and Finish button in the pause mode #248
+update the Resume and Finish button in the pause mode in accordance with the issue which allows users pause functionality.
+**Subtask 2 : **Change Start button functionalities. #249
+Created the START button and added its necessary functionalities.
+**Subtask 3 :** Modify button functionality and color update. #250
+Enhanced the intuitiveness of the "Start" button by making color modifications for a more visually appealing design. Additionally, adjusted the functionality to improve user understanding, particularly in relation to the "Stop" action.
+**Subtask 4 :** Change the colors and layout of the button. #251
+Modified both the color and layout of the button in accordance with the specified requirements, ensuring that the changes align with the desired design specifications.
+**Subtask 5 :** Modify hold to pause button to be more descriptive. #252
+The existing hold-to-pause button was modified to be more descriptive and display a better design with a dark background tint and utilizing a monospace font. Its linked functionality dictates its behavior.
+**Subtask 6 :** Add a updated Start Button to the layout and style it accordingly. #253
+The button is crafted to align visually with the app's overarching design, displaying a dark background tint and utilizing a monospace font. Its behavior, including the actions triggered upon clicking the button, is determined by its associated functionality.
+**Subtask 7 :** Make changes in Start button to better suit the requirements. #254
+Revised the operation of the 'Stop' button to now function as a 'Pause' button within the 'HoldToStopButton' feature.
 
 # 7. Group
 ## Directories
