@@ -128,6 +128,34 @@ Issue was to give user option to select one of the 3 feature (show speed, distan
 
 > Dependencies: There are no dependencies with any other groups.
 
+# 5. Group
+### Directories modified: 
+* src/main/java/de/dennisguse/opentracks/TrackListActivity.java
+* src/main/java/de/dennisguse/opentracks/TrackRecordingActivity.java
+* src/main/java/de/dennisguse/opentracks/TrackStoppedActivity.java
+* src/main/java/de/dennisguse/opentracks/services/TrackRecordingService.java
+* src/main/java/de/dennisguse/opentracks/services/announcement/VoiceAnnouncement.java
+* src/main/res/drawable/ic_baseline_play_arrow_24.xml
+* src/main/res/layout/interval_list_view.xml
+* src/main/res/layout/statistics_recorded.xml
+* src/main/res/layout/track_recording.xml
+* src/main/res/layout/track_stopped.xml
+* src/main/res/menu/track_menu_custom.xml
+
+### Purpose:
+* Ensure the initial screen provides a seamless and user-friendly experience.
+* Implement a clearly visible and labeled START/STOP/RESUME button for straightforward user interaction.
+* Address any existing or newly created bugs within the corresponding execution flow.
+
+### Explanation:
+* `TrackListActivity.java`: The `TrackListActivity` class extends `AbstractTrackDeleteActivity` to implement functionality that displays a list of all previously or recently completed tracks. This class interacts with the `TrackRecordingService` and `TrackRecorded` activity to retrieve detailed information about the tracks.
+* `TrackRecordingActivity.java`: The `TrackRecordActivity` class extends `AbstractActivity` to implement functionality for displaying, recording, or resuming a track activity. It is designed to ensure that the screen remains active and presents pertinent information about the current tracking session based on the selected option.
+* `TrackStoppedActivity.java`: The `TrackStoppedActivity` class extends `AbstractTrackDeleteActivity` to implement functionality that displays details of the currently executing track, for both pause and stop actions. This class interacts with `TrackEditActivity.java` to present the relevant elements of the tracking status.
+* `TrackRecordingService.java`: The `TrackRecordingService` class primarily orchestrates the comprehensive functionality of tracking speed, distance, and time. It achieves this by interfacing with relevant programs that handle GPS, clock, and other necessary components. Additionally, the class interacts with the `NotificationManager` to present notifications that convey information about the current tracking status.
+* `VoiceAnnouncement.java`: The `VoiceAnnouncement` class is tasked with converting digital statistics of the current tracking into modulated speech.
+
+### Dependencies:
+
 # 6. Group
 > Directories: src/main/java/de/dennisguse/opentracks/
 
