@@ -162,6 +162,47 @@ Issue was to give user option to select one of the 3 feature (show speed, distan
 > Purpose: Add different states of START,STOP, RESUME to the tracking feature along with additional visual enhancements.
 
 
+# 7. Group
+## Directories
+- `src/main/res/values/`
+- `src/main/res/xml/`
+- `src/main/java/de/dennisguse/opentracks/settings/`
+-  `src/main/java/de/dennisguse/opentracks/services/announcement/`
+
+## Purpose
+
+-   The view layer code lies in the file settings_announcement.xml.
+    
+-   So the source code lies in the announcement folder in services. There are mainly 3 files namely VoiceAnnouncement.java, VoiceAnnouncementManager.java and VoiceAnnouncement.java
+    
+-   VoiceAnnouncementManager.java is responsible for setting up the text to speech service as well as stop it at the end of sprint. It also has functions which sets the frequency of announcements based on user settings. Also, it checks if the service has been setup and act as a middleware between Manager and Util.
+    
+-   VoiceAnnouncement.java has all the special use case functions as changing the focus of announcement to different modes, check for tts service. Lastly, VoiceAnnouncementUtils.java implements the method of checking the metrics, whether it is miles, metres. Km etc. It also has one announce() method which takes all of the statistics and build a text string of what to announce based on the stats and user preference and return it to Manager which actually runs the text-to-speech service to announce the track stats.
+
+
+
+## Enhancement Request
+
+### Issue #181: Current Heart Rate as Speech Output
+- **Problem**: The existing speech output options only allow selecting average heart rates, lacking the functionality to announce the current heart rate during short sprints.
+
+- **Proposed Solution**: Introduce an option to select and vocalize the current heart rate (as displayed on the interface) for speech output. Additionally, include a preference setting to enable/disable this feature.
+
+1. **SubTask 1: Add UI for Announcement of Current Heart Rate in Settings** (#269) - Development of user interface elements within settings to accommodate the selection of the current heart rate for vocal output.
+
+2. **SubTask 2: Make a Function to Return Boolean Based on User Preference** (#270) - Create a function to determine the user's preference setting for enabling or disabling the current heart rate announcement.
+
+3. **SubTask 3: Make a Unit Test Case Function for User Preference** (#271) - Develop unit test cases to validate the functionality of user preference settings related to the heart rate announcement.
+
+4. **SubTask 4: Locate and Implement the Heart Rate Voice Announcement based on UI** (#272) - Implement the functionality to vocalize the current heart rate based on the user's selection in the settings.
+
+5. **SubTask 5: Integrate the Heart Rate Data from the Sensor** (#273) - Integration of heart rate data from sensors to accurately capture real-time heart rate values for speech output.
+
+6. **SubTask 6: Integrate Max Heart Rate Announcement at the End of Sprint** (#274) - Incorporate functionality to announce the maximum heart rate achieved at the end of a sprint activity.
+
+7. **# Quality Assurance for Issue #181** (#275) - Responsible for ensuring code integrity, identifying bad coding practices, and verifying successful code compilation for implemented feature.
+
+
 # 9. Group
 > Directories : src/main/java/de/dennisguse/opentracks/publicapi/
 
