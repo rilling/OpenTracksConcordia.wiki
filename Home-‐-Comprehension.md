@@ -269,7 +269,54 @@ Directories: `** Main Directories**`
              `10.src/main/res/xml/settings_aggregated_stats.xml`
 
 Purpose: Add the aggregated stats to the setting menu and displaying it whenever the user switches on the aggregated stats option.
-                     src/main/java/de/dennisguse/opentracks/settings
+         To comprehend the purpose and functionality of the source code assigned to our group, The key components and the roles within the context of a fitness or activity tracking application:
+
+1. **Enhancement of Aggregated Statistics Feature:**
+   - The primary function of the source code is to enhance the application's ability to display aggregated statistics related to user activities. This includes metrics like total distance covered, total time spent on activities, average pace, and the fastest pace achieved.
+   - The new feature being introduced is the calculation and display of total elevation gain. This is particularly relevant for users engaged in outdoor activities such as hiking, trail running, or mountain biking, where elevation gain is a significant metric.
+
+2. **Customizable Dashboard Implementation:**
+   - A significant portion of the source code is dedicated to creating a customizable dashboard for users. This dashboard allows users to select and display the statistics that are most relevant to them.
+   - Customizability means users can choose to display metrics like total elevation gain, alongside other standard metrics, based on their personal preferences or the specific requirements of their fitness regime.
+
+3. **Integration with Existing Application Structure:**
+   - The source code is designed to integrate seamlessly with the existing structure of the application. This includes compatibility with data collection methods, user interface elements, and the overall design ethos of the app.
+   - It should interact efficiently with the app's database to fetch and display the required data without significant performance impact.
+
+4. **User Interface and User Experience Considerations:**
+   - Part of the source code will focus on the user interface (UI) aspects, ensuring that the new features are accessible, easy to understand, and visually consistent with the rest of the application.
+   - It should also consider the user experience (UX), ensuring that the process of customizing the dashboard is intuitive and adds value to the user's interaction with the app.
+
+5. **Data Handling and Accuracy:**
+   - Ensuring the accuracy of the data, especially for the newly introduced metrics like elevation gain, is crucial. The source code must include algorithms or methods for accurately calculating these metrics based on user activity data.
+   - It must also handle data securely and efficiently, respecting user privacy and ensuring that the performance of the app is not compromised.
+
+Subclasses of Aggregated Statistics
+Distance - Represents distance-related statistics.
+
+TotalTime - Represents total time-related statistics.
+
+MovingTime - Represents moving time-related statistics.
+
+SpeedOrPace (Abstract Class) - Represents either speed or pace statistics.
+
+AverageMovingSpeed - Represents average moving speed-related statistics.
+
+AverageSpeed - Represents average speed-related statistics.
+
+MaxSpeed - Represents maximum speed-related statistics.
+
+AverageMovingPace - Represents average moving pace-related statistics.
+
+AveragePace - Represents average pace-related statistics.
+
+FastestPace - Represents fastest pace-related statistics.
+
+Altitude - Represents altitude-related statistics.
+
+Gain - Represents altitude gain-related statistics.
+
+        
          
 
 Dependencies:
