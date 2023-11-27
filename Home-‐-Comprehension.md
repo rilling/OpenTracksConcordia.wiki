@@ -257,10 +257,10 @@ The Java classes are part of an Android application that involves tracking outdo
 
 # 11. Group
 Directories: ** Main Directories**
-             *  src/main/java/de/dennisguse/opentracks/settings
-*   	      src/main/java/de/dennisguse/opentracks/ui/aggregatedStatistics
-*               src/main/res/value
-*               src/main/res/xml
+              1. src/main/java/de/dennisguse/opentracks/settings
+1.   	      src/main/java/de/dennisguse/opentracks/ui/aggregatedStatistics
+1.               src/main/res/value
+1.               src/main/res/xml
              **java and xml files**
              5.src/main/java/de/dennisguse/opentracks/ui/aggregatedStatistics/AggregatedStatisticsAdapter.java
              6.src/main/java/de/dennisguse/opentracks/settings/AggregatedStatsSettingsFragment.java
