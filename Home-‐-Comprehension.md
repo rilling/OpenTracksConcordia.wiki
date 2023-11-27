@@ -124,7 +124,9 @@ Issue was to give user option to select one of the 3 feature (show speed, distan
  
    - `MotivationalAnnouncements.java`: The `MotivationalAnnouncements` class is to show modularity and it contains a set of predefined messages set by the developer that serves as the string to be passed to the function that would be called in a class to convert the text to speech.
 
-
+   - `TextToSpeech Class`: This class handles the core functionality of announcing the messages. The package `android.speech.tts` is used in this to synthesize speech from text for immediate playback. An instance of this class is created and then used  whenever an announcement should be made. At the end, the instance is stopped and tts service is shutdown.
+   - Voice announcement is a service as part of the OpenTracks application. One of the important aspect of this service is that it is able to perform tasks at regular intervals of time by keeping track of statistics related to the Time. After performing the desired tasks, the service could be stopped.
+   - All the statistics related to the Distance, time, speed and other activities could be accessed through this and could be announced to the user. 
 
 > Dependencies: There are no dependencies with any other groups.
 
