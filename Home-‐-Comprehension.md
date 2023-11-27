@@ -13,6 +13,7 @@
 - src\main\java\de\dennisguse\opentracks\services\WeatherFetchService.java
 > Purpose: The main purpose was to retrieve the weather information on the day/time when the workout ended for the given location.  
 - Issue [#189](https://github.com/rilling/OpenTracksConcordia/issues/189)
+- API Example: http://api.weatherstack.com/current?access_key=fa97a8d025bc2ed677edfd981a7491b7&query=73.9484834,-72.09889
 > **Purpose 1: Create a Model Class for Weather Info** 
 - Issue [#231](https://github.com/rilling/OpenTracksConcordia/issues/231)
 The source code creates a Weather Information Model class to map attributes like temperature, wind speed, humidity, and wind direction.
@@ -40,6 +41,18 @@ The source code implements a method `getHumidity` that fetches Humidity data fro
 > **Purpose 7:Extract function to get Wind Direction.**
 - Issue [#237](https://github.com/rilling/OpenTracksConcordia/issues/237)
 The source code implements a method `getWindDirection` that fetches wind direction-based data from the weather information.
+
+### Impact of `WeatherInfo.java`
+- **Model Enhancement**: Adding new fields for extended weather information will increase the complexity of `WeatherInfo.java` the class. Every additional attribute will require updates to serialization/deserialization logic and possible changes to Parcelable implementations, which can affect performance during object transmission.
+- **Timestamping**: Including a timestamp for when the weather data was fetched will necessitate additional logic to handle time zones and daylight saving time, increasing the complexity of date and time management in the application.
+- **GPS Data Storage**: Storing GPS coordinates will involve ensuring precision and potentially dealing with edge cases around geographical data handling.
+
+### Impact of `WeatherFetchService.java`
+
+- **API Interactions**: Integrating real-time and historical weather data fetching will add complexity to the API interactions. This includes handling API rate limits and response parsing for the new data points.
+- **GPS Integration**: Incorporating GPS data to fetch location-specific weather data will require the service to handle additional parameters and potentially new logic for geolocation-based querying.
+- **Security Measures**: Moving from a hardcoded API key to a secure key management system will enhance security but will require implementing new libraries or services, potentially impacting the application startup time and performance.
+
 
 > Dependencies with other Groups: G2, etc...
 
