@@ -291,30 +291,31 @@ Purpose: Add the aggregated stats to the setting menu and displaying it whenever
    - Ensuring the accuracy of the data, especially for the newly introduced metrics like elevation gain, is crucial. The source code must include algorithms or methods for accurately calculating these metrics based on user activity data.
    - It must also handle data securely and efficiently, respecting user privacy and ensuring that the performance of the app is not compromised.
 
-Subclasses of Aggregated Statistics
-Distance - Represents distance-related statistics.
+**Subclasses of Aggregated Statistics**
 
-TotalTime - Represents total time-related statistics.
+`Distance - Represents distance-related statistics.`
 
-MovingTime - Represents moving time-related statistics.
+`TotalTime - Represents total time-related statistics.`
 
-SpeedOrPace (Abstract Class) - Represents either speed or pace statistics.
+`MovingTime - Represents moving time-related statistics.`
 
-AverageMovingSpeed - Represents average moving speed-related statistics.
+`SpeedOrPace (Abstract Class) - Represents either speed or pace statistics.`
 
-AverageSpeed - Represents average speed-related statistics.
+`AverageMovingSpeed - Represents average moving speed-related statistics.`
 
-MaxSpeed - Represents maximum speed-related statistics.
+`AverageSpeed - Represents average speed-related statistics.`
 
-AverageMovingPace - Represents average moving pace-related statistics.
+`MaxSpeed - Represents maximum speed-related statistics.`
 
-AveragePace - Represents average pace-related statistics.
+`AverageMovingPace - Represents average moving pace-related statistics.`
 
-FastestPace - Represents fastest pace-related statistics.
+`AveragePace - Represents average pace-related statistics.`
 
-Altitude - Represents altitude-related statistics.
+`FastestPace - Represents fastest pace-related statistics.`
 
-Gain - Represents altitude gain-related statistics.
+`Altitude - Represents altitude-related statistics.`
+
+`Gain - Represents altitude gain-related statistics.`
 
         
          
