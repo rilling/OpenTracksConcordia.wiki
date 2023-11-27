@@ -8,9 +8,38 @@
 
 
 # 1. Group
-> Directory (ies): List here the main directories 
+> Directory (ies): 
+- src\main\java\de\dennisguse\opentracks\data\models\WeatherInfo.java
+- src\main\java\de\dennisguse\opentracks\services\WeatherFetchService.java
+> Purpose: The main purpose was to retrieve the weather information on the day/time when the workout ended for the given location.  
+- Issue [#189](https://github.com/rilling/OpenTracksConcordia/issues/189)
+> **Purpose 1: Create a Model Class for Weather Info** 
+- Issue [#231](https://github.com/rilling/OpenTracksConcordia/issues/231)
+The source code creates a Weather Information Model class to map attributes like temperature, wind speed, humidity, and wind direction.
 
-> Purpose:Describe here what the source code assigned to your group does, 
+> **Purpose 2: Create a Service Class for Weather Data retrieval** 
+- Issue [#232](https://github.com/rilling/OpenTracksConcordia/issues/232)
+The source code creates a service class for Weather Data retrieval and implements helper methods like `getHttpURLConnection`, `getURL`.
+
+> **Purpose 3: Implement a Method to Fetch Weather Data from Latitude and Longitude.**
+- Issue [#233](https://github.com/rilling/OpenTracksConcordia/issues/233)
+The source code implements a method `getWeatherData` that fetches weather data based on passed latitude and longitude.
+
+> **Purpose 4: Extract function to get Temperature.**
+- Issue [#234](https://github.com/rilling/OpenTracksConcordia/issues/234)
+The source code implements a method `getTemperature` that fetches temperature data from the weather information.
+
+> **Purpose 5: Extract function to get Wind Speed.**
+- Issue [#235](https://github.com/rilling/OpenTracksConcordia/issues/235)
+The source code implements a method `getWindSpeed` that fetches wind speed data from the weather information.
+
+> **Purpose 6: Extract function to get Humidity.**
+- Issue [#236](https://github.com/rilling/OpenTracksConcordia/issues/236)
+The source code implements a method `getHumidity` that fetches Humidity data from the weather information.
+
+> **Purpose 7:Extract function to get Wind Direction.**
+- Issue [#237](https://github.com/rilling/OpenTracksConcordia/issues/237)
+The source code implements a method `getWindDirection` that fetches wind direction-based data from the weather information.
 
 > Dependencies with other Groups: G2, etc...
 
