@@ -180,7 +180,7 @@ Issue was to give user option to select one of the 3 feature (show speed, distan
 ### Extended Functionality Integration:
 - Implemented the necessary functionality to ensure that each button performs its intended action seamlessly. This includes backend enhancements to enable the buttons to execute tasks effectively, ensuring a smooth and responsive user experience.
 
-##Explanation
+## Explanation
 
 1. Track Stopped Screen (src/main/res/layout/track_stopped.xml):
 This file governs the layout of the screen accessed when the user pauses tracking. Notably, adjustments have been made to the Resume and Finish buttons to address a specific issue. Styling elements have been incorporated in alignment with documented requirements.
@@ -197,21 +197,27 @@ This Java file governs the functionality of the "stop" button, which has been tr
 
 ### Issue #192: Change START button
 
-**Problem: ** Currently the start button is not clearly labeled.
-**Solution: ** The button buttons were modified so that they have different states: START,STOP, RESUME. and be even label that way + different colour which enhances the overall UI experience. Buttons were also changed so that they were more intuitive and user friendly.
+**Problem:** Currently the start button is not clearly labeled.
+**Solution:** The button buttons were modified so that they have different states: START,STOP, RESUME. and be even label that way + different colour which enhances the overall UI experience. Buttons were also changed so that they were more intuitive and user friendly.
 
 **Subtask 1:** Update the Resume and Finish button in the pause mode #248
 update the Resume and Finish button in the pause mode in accordance with the issue which allows users pause functionality.
-**Subtask 2 : **Change Start button functionalities. #249
+
+**Subtask 2 👍 **Change Start button functionalities. #249
 Created the START button and added its necessary functionalities.
+
 **Subtask 3 :** Modify button functionality and color update. #250
 Enhanced the intuitiveness of the "Start" button by making color modifications for a more visually appealing design. Additionally, adjusted the functionality to improve user understanding, particularly in relation to the "Stop" action.
+
 **Subtask 4 :** Change the colors and layout of the button. #251
 Modified both the color and layout of the button in accordance with the specified requirements, ensuring that the changes align with the desired design specifications.
+
 **Subtask 5 :** Modify hold to pause button to be more descriptive. #252
 The existing hold-to-pause button was modified to be more descriptive and display a better design with a dark background tint and utilizing a monospace font. Its linked functionality dictates its behavior.
+
 **Subtask 6 :** Add a updated Start Button to the layout and style it accordingly. #253
 The button is crafted to align visually with the app's overarching design, displaying a dark background tint and utilizing a monospace font. Its behavior, including the actions triggered upon clicking the button, is determined by its associated functionality.
+
 **Subtask 7 :** Make changes in Start button to better suit the requirements. #254
 Revised the operation of the 'Stop' button to now function as a 'Pause' button within the 'HoldToStopButton' feature.
 
