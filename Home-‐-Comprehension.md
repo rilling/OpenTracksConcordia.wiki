@@ -414,7 +414,9 @@ Directories: `** Main Directories**`
              `7.src/main/java/de/dennisguse/opentracks/settings/MainSettingsFragment.java`
              `8.src/main/res/values/settings.xml`
              `9.src/main/res/values/strings.xml`
-             `10.src/main/res/xml/settings_aggregated_stats.xml`
+             `10.src/main/res/xml/settings_aggregated_stats.xml
+***
+`
 
 Purpose: Add the aggregated stats to the setting menu and displaying it whenever the user switches on the aggregated stats option.
          To comprehend the purpose and functionality of the source code assigned to our group, The key components and the roles within the context of a fitness or activity tracking application:
