@@ -253,3 +253,24 @@ The Java classes are part of an Android application that involves tracking outdo
    - `StatisticViewHolder.java`- Serving as a generic base, this class facilitates the creation of view holders capable of displaying diverse types of statistics in the app. The integration of data binding and the abstraction provided by this class presents a flexible and extensible approach for managing various statistics in a modular manner.
 
 > Dependencies:
+
+
+# 11. Group
+Directories:  Main Directories
+             1.src/main/java/de/dennisguse/opentracks/settings
+	     2.src/main/java/de/dennisguse/opentracks/ui/aggregatedStatistics
+             3.src/main/res/values
+             4.src/main/res/xml
+             **java and xml files**
+             5.src/main/java/de/dennisguse/opentracks/ui/aggregatedStatistics/AggregatedStatisticsAdapter.java
+             6.src/main/java/de/dennisguse/opentracks/settings/AggregatedStatsSettingsFragment.java
+             7.src/main/java/de/dennisguse/opentracks/settings/MainSettingsFragment.java
+             8.src/main/res/values/settings.xml
+             9.src/main/res/values/strings.xml
+             10.src/main/res/xml/settings_aggregated_stats.xml
+
+Purpose: Add the aggregated stats to the setting menu and displaying it whenever the user switches on the aggregated stats option.
+                     src/main/java/de/dennisguse/opentracks/settings
+         
+
+Dependencies:
