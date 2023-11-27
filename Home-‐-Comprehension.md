@@ -203,7 +203,7 @@ This Java file governs the functionality of the "stop" button, which has been tr
 **Subtask 1:** Update the Resume and Finish button in the pause mode #248
 update the Resume and Finish button in the pause mode in accordance with the issue which allows users pause functionality.
 
-**Subtask 2 👍 **Change Start button functionalities. #249
+**Subtask 2:** Change Start button functionalities. #249
 Created the START button and added its necessary functionalities.
 
 **Subtask 3 :** Modify button functionality and color update. #250
