@@ -126,7 +126,7 @@ Issue was to give user option to select one of the 3 feature (show speed, distan
 
 
 
-> Dependencies:
+> Dependencies: There are no dependencies with any other groups.
 
 # 6. Group
 > Directories: src/main/java/de/dennisguse/opentracks/
