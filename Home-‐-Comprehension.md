@@ -199,9 +199,13 @@ The Java classes are part of an Android application that involves tracking outdo
 
 
 # 10. Group
-> Directories: src/main/java/de/dennisguse/opentracks/viewmodels
 
-> Purpose: The code within the `viewmodels` directory is dedicated to presenting the user's movement statistics and related details, such as time, distance, and speed. The classes contained in this directory include:
+### Directories: 
+* src/main/java/de/dennisguse/opentracks/viewmodels
+* src/main/java/de/dennisguse/opentracks/settings/PreferencesUtils.java
+
+### Purpose: 
+1. The code within the `viewmodels` directory is dedicated to presenting the user's movement statistics and related details, such as time, distance, and speed. The classes contained in this directory include:
 
    -  `ClockViewHolder.java`- This class functions as a view holder specifically tailored for displaying a clock, showcasing the current date and time.
 
@@ -252,7 +256,23 @@ The Java classes are part of an Android application that involves tracking outdo
 
    - `StatisticViewHolder.java`- Serving as a generic base, this class facilitates the creation of view holders capable of displaying diverse types of statistics in the app. The integration of data binding and the abstraction provided by this class presents a flexible and extensible approach for managing various statistics in a modular manner.
 
-> Dependencies:
+2. Calculate calories burnt Issue [#188](https://github.com/rilling/OpenTracksConcordia/issues/188). The primary problem is that the OpenTracks application lacks the functionality to compute the calories burnt during an exercise session. To address this issue, we are working on a solution that involves incorporating factors such as age, duration, weight, and the type of exercise to accurately calculate the calories burned. 
+* We are using the below formula:
+> * Calculate Basal Metabolic Rate (BMR): You can use the Harris-Benedict equation to estimate BMR.
+> * For men: BMR = 88.362 + (13.397 x weight in kg) + (4.799 x height in cm) - (5.677 x age in years)
+> * For women: BMR = 447.593 + (9.247 x weight in kg) + (3.098 x height in cm) - (4.330 x age in years)
+
+Class used:
+   -  `PreferencesUtils.java`-  Provides methods for interacting with Android's `SharedPreferences`. `SharedPreferences` is a key-value store where you can save primitive data types persistently across app sessions. This utility class abstracts the interaction with `SharedPreferences`, providing a convenient interface for the rest of the application to read and write preferences. It includes some error handling to account for potential mismatches in data types.
+
+Following subtasks are generated for Issue [#188](https://github.com/rilling/OpenTracksConcordia/issues/188)
+
+* Issue [#283](https://github.com/rilling/OpenTracksConcordia/issues/283): Get user default values from user preference.
+* Issue [#284](https://github.com/rilling/OpenTracksConcordia/issues/284): Get user gender from user preference
+* Issue [#285](https://github.com/rilling/OpenTracksConcordia/issues/285): Get user weight from user preference
+* Issue [#286](https://github.com/rilling/OpenTracksConcordia/issues/286): Get user height from user preference
+* Issue [#287](https://github.com/rilling/OpenTracksConcordia/issues/287): Get user age from user preference
+* Issue [#288](https://github.com/rilling/OpenTracksConcordia/issues/288): Calculate calories based on Basal Metabolic Rate (BMR)
 
 
 # 11. Group
