@@ -82,6 +82,8 @@ Speech Output:
 - src/main/java/de/dennisguse/opentracks/services (used in resolving [#177](https://github.com/rilling/OpenTracksConcordia/issues/177))
 - src/main/java/de/dennisguse/opentracks/services/announcement (used in resolving [#185](https://github.com/rilling/OpenTracksConcordia/issues/185))
 - src/main/java/de/dennisguse/opentracks/util (used in resolving [#185](https://github.com/rilling/OpenTracksConcordia/issues/185))
+- src/androidTest/java/de/dennisguse/opentracks/introduction (used in resolving [#298](https://github.com/rilling/OpenTracksConcordia/issues/298))
+- src/main/res/values/strings.xml (used in resolving [#297](https://github.com/rilling/OpenTracksConcordia/issues/297))
 
 > Purpose1: The source code assigned to the group is used to display statistics that are frequently updated.
 (to be enhanced)
@@ -111,6 +113,10 @@ Issue was to give user option to select one of the 3 feature (show speed, distan
    - `Speed.java`: The `Speed` class represents a speed value and provides utility methods for handling speed conversions. It supports various constructors for creating instances based on different parameters, static methods for mathematical operations, and instance methods for conversions between different unit systems.
    
    - `SpeedFormatter.java`: `SpeedFormatter` is responsible for formatting speed values based on the specified unit system and whether the result should be in speed or pace. It follows the builder pattern for customization and provides methods for formatting speeds.
+
+   - `string.xml`: This is an XML file, typically used in Android development to define resources like strings, arrays, and other UI-related elements.
+
+   - `IntroductionActivityTest.java`: `IntroductionActivityTest` essentially automates interactions with UI elements and verifies whether certain expected behaviors or states are achieved within the IntroductionActivity of the Android application.
 
 > Purpose2: The source code assigned to the group is used to announce the user's statistics and needs to be edited to include motivational quotes also (speech output).
 - Issue [#185](https://github.com/rilling/OpenTracksConcordia/issues/185)
