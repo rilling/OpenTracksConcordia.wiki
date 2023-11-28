@@ -418,8 +418,9 @@ Directories: `** Main Directories**`
 ***
 `
 
-Purpose: Add the aggregated stats to the setting menu and displaying it whenever the user switches on the aggregated stats option.
+**Purpose**: Add the aggregated stats to the setting menu and displaying it whenever the user switches on the aggregated stats option.
          To comprehend the purpose and functionality of the source code assigned to our group, The key components and the roles within the context of a fitness or activity tracking application:
+## explaination
 
 1. **Enhancement of Aggregated Statistics Feature:**
    - The primary function of the source code is to enhance the application's ability to display aggregated statistics related to user activities. This includes metrics like total distance covered, total time spent on activities, average pace, and the fastest pace achieved.
@@ -441,7 +442,7 @@ Purpose: Add the aggregated stats to the setting menu and displaying it whenever
    - Ensuring the accuracy of the data, especially for the newly introduced metrics like elevation gain, is crucial. The source code must include algorithms or methods for accurately calculating these metrics based on user activity data.
    - It must also handle data securely and efficiently, respecting user privacy and ensuring that the performance of the app is not compromised.
 
-**Subclasses of Aggregated Statistics**
+### **Subclasses of Aggregated Statistics**
 
 `Distance - Represents distance-related statistics.`
 
@@ -470,4 +471,4 @@ Purpose: Add the aggregated stats to the setting menu and displaying it whenever
         
          
 
-Dependencies:
+Dependencies: No dependenvies with other groups
