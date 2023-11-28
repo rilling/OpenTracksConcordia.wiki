@@ -414,7 +414,7 @@ Directories: `** Main Directories**`
              `7.src/main/java/de/dennisguse/opentracks/settings/MainSettingsFragment.java`
              `8.src/main/res/values/settings.xml`
              `9.src/main/res/values/strings.xml`
-             `10.src/main/res/xml/settings_aggregated_stats.xml
+             ``10.src/main/res/xml/settings_aggregated_stats.xml`
 ***
 `
 
