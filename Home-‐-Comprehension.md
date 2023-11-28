@@ -68,7 +68,7 @@ The source code implements a method `getWindDirection` that fetches wind directi
 
 > Purpose: 
 
-Time announcement Speech output #178
+Time announcement Speech output [#178](https://github.com/rilling/OpenTracksConcordia/issues/178)
 
 The source code should implement the Time of day announcement feature on select intervals.   
 
