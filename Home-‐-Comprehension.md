@@ -66,8 +66,22 @@ The source code implements a method `getWindDirection` that fetches wind directi
 - src/main/java/de/dennisguse/opentracks/services/announcement/VoiceAnnouncementUtils.java
 - src/main/java/de/dennisguse/opentracks/util/CTime.java
 
-> Purpose: Implemented the Time of day announcement feature on select intervals.
-* For example: 
+> Purpose: 
+
+Time announcement Speech output #178
+
+The source code should implement the Time of day announcement feature on select intervals.   
+
+Tasks:
+-Add a button to toggle the announcement switch for the current time.
+-Add utility function to get current time of the system for issue.
+-Introduce the utility class `SpeechTxtForTime` within the `de.dennisguse.opentracks.util` package. 
+-Declare the necessary String variables in the settings.xml file and strings.xml file for the toggle switch which allows the user to toggle the announcement of the current time in specified intervals.
+-Add setter method setVoiceAnnounceTime for setting voice_announce_time_key. This method allows setting the value of the voice announce time preference.
+-Call the shouldVoiceAnnounceTime function using new classes CTime and SpeechTxtForTime 
+
+
+
 Speech Output:
 "Time: 14:45", "Total Route: 22KM". "Pace: 4:49", etc.
 
