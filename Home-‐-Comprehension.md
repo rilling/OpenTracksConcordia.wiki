@@ -94,21 +94,27 @@ Speech Output:
 
 > **Purpose 1:Adding a Timer Dropdown Menu**
 - Issue [#218](https://github.com/rilling/OpenTracksConcordia/issues/218) 
+  Designing a timer icon and a corresponding dropdown menu that allows user to select some time to delay the tracking
 
 > **Purpose 2:Show an information popup for selected time**
 - Issue [#219](https://github.com/rilling/OpenTracksConcordia/issues/219) 
+  When user selects a delayed time there should be a popup showing that the tracking will start after the selecting delay time
 
 > **Purpose 3:Design a label popup information**
 - Issue [#220](https://github.com/rilling/OpenTracksConcordia/issues/220) 
+  Design the front end for the popup shows the corresponding information when the delayed time is selected
 
 > **Purpose 4:Implement the delayed start time**
 - Issue [#221](https://github.com/rilling/OpenTracksConcordia/issues/221) 
+  Change the code to work according to the delayed time selected from the menu when cliking the start button
 
 > **Purpose 5:Design Timer overlay**
 - Issue [#222](https://github.com/rilling/OpenTracksConcordia/issues/222) 
+  Design the UI for the countdown time overlay that will be displayed if the user chooses to start at a delayed time
 
 > **Purpose 6:Implement the countdown overlay**
 - Issue [#224](https://github.com/rilling/OpenTracksConcordia/issues/224) 
+  Design the UI for the countdown timer overlay appears on start tracking and close once the timer is finished
 
 > **Purpose 7:Handle the delay time.**
 - Issue [#225](https://github.com/rilling/OpenTracksConcordia/issues/225) 
