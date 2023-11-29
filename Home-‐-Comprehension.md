@@ -90,6 +90,10 @@ Speech Output:
 > Directory (ies):
 - src/main/java/de/dennisguse/opentracks
 - src/main/java/de/dennisguse/opentracks/TrackListActivity.java
+- src/main/res/layout/track_list.xml
+- src/main/res/drawable/ic_activity_timer_24dp.xml
+- src/main/res/menu/timer_menu.xml
+
 > Purpose: 
 
 > **Purpose 1:Adding a Timer Dropdown Menu**
