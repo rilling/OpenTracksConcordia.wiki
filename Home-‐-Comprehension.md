@@ -93,19 +93,26 @@ Speech Output:
 > Purpose: 
 
 > **Purpose 1:Adding a Timer Dropdown Menu**
+- Issue [#218](https://github.com/rilling/OpenTracksConcordia/issues/218) 
 
 > **Purpose 2:Show an information popup for selected time**
+- Issue [#219](https://github.com/rilling/OpenTracksConcordia/issues/219) 
 
 > **Purpose 3:Design a label popup information**
+- Issue [#220](https://github.com/rilling/OpenTracksConcordia/issues/220) 
 
 > **Purpose 4:Implement the delayed start time**
+- Issue [#221](https://github.com/rilling/OpenTracksConcordia/issues/221) 
 
 > **Purpose 5:Design Timer overlay**
+- Issue [#222](https://github.com/rilling/OpenTracksConcordia/issues/222) 
 
 > **Purpose 6:Implement the countdown overlay**
+- Issue [#224](https://github.com/rilling/OpenTracksConcordia/issues/224) 
 
 > **Purpose 7:Handle the delay time.**
-- Issue [#225](https://github.com/rilling/OpenTracksConcordia/issues/225) This implements a method which handles the delayed time, sets the delay time according to the time selected in the menu
+- Issue [#225](https://github.com/rilling/OpenTracksConcordia/issues/225) 
+  This implements a method which handles the delayed time, sets the delay time according to the time selected in the menu
 
 > Dependencies with other Groups.
 
