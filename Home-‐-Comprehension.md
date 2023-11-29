@@ -90,6 +90,18 @@ Speech Output:
 # 3. Group 
 > Directory (ies):
 
+> Purpose: 
+Tasks:
+Adding a Timer Dropdown Menu 
+Show an information popup for selected time
+Design a label popup information 
+Implement the delayed start time
+Design Timer overlay
+Implement the countdown overlay
+Handle the delay time
+
+> Dependencies with other Groups
+
 
 
 # 4. Group
