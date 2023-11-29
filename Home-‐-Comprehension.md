@@ -88,18 +88,26 @@ Speech Output:
 
 # 3. Group 
 > Directory (ies):
-
+- src/main/java/de/dennisguse/opentracks
+- src/main/java/de/dennisguse/opentracks/TrackListActivity.java
 > Purpose: 
-Tasks:
-Adding a Timer Dropdown Menu 
-Show an information popup for selected time
-Design a label popup information 
-Implement the delayed start time
-Design Timer overlay
-Implement the countdown overlay
-Handle the delay time
 
-> Dependencies with other Groups
+> **Purpose 1:Adding a Timer Dropdown Menu**
+
+> **Purpose 2:Show an information popup for selected time**
+
+> **Purpose 3:Design a label popup information**
+
+> **Purpose 4:Implement the delayed start time**
+
+> **Purpose 5:Design Timer overlay**
+
+> **Purpose 6:Implement the countdown overlay**
+
+> **Purpose 7:Handle the delay time.**
+- Issue [#225](https://github.com/rilling/OpenTracksConcordia/issues/225) This implements a method which handles the delayed time, sets the delay time according to the time selected in the menu
+
+> Dependencies with other Groups.
 
 
 
