@@ -124,7 +124,8 @@ Design the UI for the countdown timer overlay appears on start tracking and clos
 - Issue [#225](https://github.com/rilling/OpenTracksConcordia/issues/225) 
   This implements a method which handles the delayed time, sets the delay time according to the time selected in the menu
 
-> Dependencies with other Groups.
+> Dependencies with other Groups:
+- There are no dependencies with other groups.
 
 
 
