@@ -72,13 +72,12 @@ Time announcement Speech output [#178](https://github.com/rilling/OpenTracksConc
 
 The source code should implement the Time of day announcement feature on select intervals.   
 
-Tasks:
-* Add a button to toggle the announcement switch for the current time.
-* Add utility function to get current time of the system for issue.
-* Introduce the utility class `SpeechTxtForTime` within the `de.dennisguse.opentracks.util` package. 
-* Declare the necessary String variables in the settings.xml file and strings.xml file for the toggle switch which allows the user to toggle the announcement of the current time in specified intervals.
-* Add setter method setVoiceAnnounceTime for setting voice_announce_time_key. This method allows setting the value of the voice announce time preference.
-* Call the shouldVoiceAnnounceTime function using new classes CTime and SpeechTxtForTime.
+> **Purpose 1: Add a button to toggle the announcement switch for the current time.
+> **Purpose 2: Add utility function to get current time of the system for issue.
+> **Purpose 3: Introduce the utility class `SpeechTxtForTime` within the `de.dennisguse.opentracks.util` package. 
+> **Purpose 4: Declare the necessary String variables in the settings.xml file and strings.xml file for the toggle switch which allows the user to toggle the announcement of the current time in specified intervals.
+> **Purpose 5: Add setter method setVoiceAnnounceTime for setting voice_announce_time_key. This method allows setting the value of the voice announce time preference.
+> **Purpose 6: Call the shouldVoiceAnnounceTime function using new classes CTime and SpeechTxtForTime.
 
 
 
